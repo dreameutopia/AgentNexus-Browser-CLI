@@ -1,0 +1,36 @@
+{
+  "name": "@agentnexus/browse-cli",
+  "version": "0.1.0",
+  "description": "AgentNexus Browser CLI — 从本地工作区直接驱动浏览器插件",
+  "type": "module",
+  "bin": {
+    "anx": "./dist/index.js",
+    "browse-cli": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "commander": "^12.1.0",
+    "ws": "^8.18.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@agentnexus/bridge": "workspace:*",
+    "@agentnexus/mcp": "workspace:*",
+    "@agentnexus/protocol": "workspace:*",
+    "@agentnexus/session": "workspace:*"
+  }
+}

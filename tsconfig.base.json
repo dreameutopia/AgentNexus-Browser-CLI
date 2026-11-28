@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": false,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "declaration": false,
+    "sourceMap": true,
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@agentnexus/protocol": ["packages/protocol/src/index.ts"],
+      "@agentnexus/bridge": ["packages/bridge/src/index.ts"],
+      "@agentnexus/session": ["packages/session/src/index.ts"],
+      "@agentnexus/mcp": ["packages/mcp/src/index.ts"]
+    }
+  }
+}
